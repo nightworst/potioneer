@@ -1,0 +1,8 @@
+## Interface: 120000
+## Title: Potioneer
+## Notes: Warning for incorrect usage of combat potions
+## Author: Drac
+## Version: 1.0
+## SavedVariables: PotioneerDB
+
+Potioneer.lua
